@@ -54,7 +54,7 @@ make OMC=/path/to/omega-mv/seed/out/omc check   # om, kcheck, host tests, mutant
 `OMC` must be the seeded compiler with sha256
 `189ada82e00bb440cb41351bd252cc68c54a1b1050051cc42a1df700081c3b54` (omega-mv main `91b3c932`; requalified
 2026-10-26: every unit `KCHECK PASS`, all host gates, mutants 57/57, module build, QEMU cases).
-The test oracles are the earlier C of this work, aien-dev/aienux `feat/own-gpu-driver` at `c9678d7b`, kept in this repository as the branch
+The test oracles are the earlier C of this work, drakestapleton/aienux `feat/own-gpu-driver` at `c9678d7b`, kept in this repository as the branch
 `oracle/aienux-c9678d7b` (the Makefile checks the commit id).
 
 ## Licence
