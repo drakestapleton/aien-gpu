@@ -1,3 +1,5 @@
+> **RETIRED:** This repository is retired and preserved read-only as historical archive. Active development has moved to **omega-mv** ([Interplane](https://interplane.io/drakestapleton/omega-mv) | [GitHub](https://github.com/drakestapleton/omega-mv)), specifically `gpu/driver/aien-gpu/` (consolidated from `aienux/gpu/`) and `gpu/nvidia/native/aiengpu/`. The legacy C kernel module `kmod/aien_gpu.ko` is quarantined per `RCCA-SPARK-DMA-UAF-20261126` and superseded by `gpu/driver/om3/gb20b_om3_dma.om`.
+
 # aien-gpu
 
 AIEN's own kernel driver for the GB10 GPU in the DGX Spark, replacing NVIDIA's `nvidia.ko` and
